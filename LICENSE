@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Jérôme Morio
+Copyright (c) 2026 Jason Beh and Jérôme Morio
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+The files in third_party/era are distributed under their own MIT license
+(Copyright (c) 2022 ERA Group, Technical University of Munich), see
+third_party/era/LICENSE.
