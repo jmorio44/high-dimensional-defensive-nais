@@ -3,7 +3,7 @@
 Code and data accompanying the paper
 
 > J. Beh and J. Morio, *Defensive nonparametric importance sampling for rare event estimation in high
-> dimension*, submitted to the Journal of Computational and Graphical Statistics, 2026.
+> dimension*,
 
 The method estimates a small failure probability p = P(G(X) <= 0) by adaptive importance sampling
 within the improved cross-entropy (iCE) scheme. The auxiliary density is written in Sklar form in the
@@ -38,7 +38,7 @@ The code is pure Python. It was run with Python 3.13, numpy 2.5, scipy 1.18, pyv
 and matplotlib 3.11 (Linux, x86-64); any numpy >= 2.0 and scipy >= 1.14 should work.
 
 ```bash
-git clone <repository URL> && cd defensive-nais
+git clone https://github.com/TON_COMPTE/high-dimensional-defensive-nais.git && cd high-dimensional-defensive-nais
 python -m pip install -r requirements.txt
 ```
 
